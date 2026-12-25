@@ -3,7 +3,7 @@
 Projet final de Systèmes (Ubuntu).
 
 ## Répartition
-1. CPU et RAM (top, htop) : à attribuer
+1. CPU et RAM (top, htop) : Oplan
 2. Disque et réseau (iostat, iotop, nethogs, iftop) : à attribuer
 3. Logs (journalctl) : à attribuer
 4. Charge de travail et diagnostic (stress) : Neissa
